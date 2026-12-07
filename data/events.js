@@ -1,6 +1,17 @@
 window.CHATTANOOGA_EVENTS = {
-  "last_updated": "2026-11-30T21:07:51.829418+00:00",
+  "last_updated": "2026-12-07T21:40:49.679103+00:00",
   "events": [
+    {
+      "id": "7f992087d022",
+      "title": "SCUBA Claus in the River Journey building",
+      "start": "2026-12-12T00:00:00",
+      "end": null,
+      "description": null,
+      "url": "https://tnaqua.org/visit/holidays-under-the-peaks/#scuba-claus",
+      "venue": "Tennessee Aquarium",
+      "category": "Family",
+      "source": "tnaqua.org"
+    },
     {
       "id": "f6129c32d8a2",
       "title": "Nightlife: 2026 Wrapped (21+)",
